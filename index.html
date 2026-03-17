@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AGRILIFE – Giải pháp phân bón thông minh cho nông nghiệp hiện đại. Dinh dưỡng chuẩn – Cây khỏe mạnh – Mùa vụ bội thu." />
+  <meta name="keywords" content="phân bón, nông nghiệp, AGRILIFE, phân NPK, phân hữu cơ, phân lá, năng suất cao" />
+  <title>AGRILIFE – Giải Pháp Phân Bón Thông Minh</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header id="header" class="header">
+    <div class="container header__inner">
+      <a href="#home" class="logo" id="logo-link">
+        <div class="logo__img">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" width="48" height="48">
+            <rect width="48" height="48" rx="10" fill="#D68A28"/>
+            <path d="M24 8C24 8 14 16 14 26a10 10 0 0020 0C34 16 24 8 24 8z" fill="#4DAA50"/>
+            <path d="M24 20v16M20 30l4-4 4 4" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <span class="logo__text">AGRI<span>LIFE</span></span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#home" class="nav__link">Trang chủ</a>
+        <a href="#products" class="nav__link">Sản phẩm</a>
+        <a href="#benefits" class="nav__link">Lợi ích</a>
+        <a href="#contact" class="nav__link">Liên hệ</a>
+        <a href="#contact" class="btn btn--primary nav__cta">Đặt hàng ngay</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Mở menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section id="home" class="hero">
+    <div class="hero__bg">
+      <img src="hero_banner.png" alt="Cánh đồng AGRILIFE" class="hero__img" />
+      <div class="hero__overlay"></div>
+    </div>
+    <div class="container hero__content">
+      <div class="hero__badge animate-fade-up">🌾 Tin dùng bởi hơn 60,000 nông dân</div>
+      <h1 class="hero__title animate-fade-up">AGRILIFE – Giải Pháp Phân Bón Thông Minh<br/>Cho Nông Nghiệp Hiện Đại</h1>
+      <p class="hero__slogan animate-fade-up">Dinh dưỡng chuẩn – Cây khỏe mạnh – Mùa vụ bội thu</p>
+      <div class="hero__cta animate-fade-up">
+        <a href="#products" class="btn btn--primary btn--lg" id="hero-view-products">
+          <i class="fas fa-seedling"></i> Xem sản phẩm
+        </a>
+        <a href="#contact" class="btn btn--outline btn--lg" id="hero-consult">
+          <i class="fas fa-phone-alt"></i> Nhận tư vấn ngay
+        </a>
+      </div>
+      <div class="hero__stats animate-fade-up">
+        <div class="hero__stat">
+          <span class="hero__stat-num">60k</span>
+          <span class="hero__stat-label">Nông dân tin dùng</span>
+        </div>
+        <div class="hero__stat">
+          <span class="hero__stat-num">20+</span>
+          <span class="hero__stat-label">Dòng sản phẩm</span>
+        </div>
+        <div class="hero__stat">
+          <span class="hero__stat-num">15+</span>
+          <span class="hero__stat-label">Năm kinh nghiệm</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll-hint">
+      <span>Cuộn xuống</span>
+      <i class="fas fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- ========== MARQUEE ========== -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>🌱 Phân NPK Tổng Hợp</span>
+      <span>🌿 Phân Hữu Cơ Vi Sinh</span>
+      <span>💧 Phân Bón Lá</span>
+      <span>🪨 Phân Kali Tăng Trưởng</span>
+      <span>🌾 Phân Đạm (Ure)</span>
+      <span>🏔️ Phân Lân</span>
+      <span>🍊 Phân Cây Ăn Trái</span>
+      <span>🌾 Phân Cho Lúa</span>
+      <span>🌍 Phân Cải Tạo Đất</span>
+      <span>🧫 Chế Phẩm Sinh Học</span>
+      <!-- duplicate for seamless loop -->
+      <span>🌱 Phân NPK Tổng Hợp</span>
+      <span>🌿 Phân Hữu Cơ Vi Sinh</span>
+      <span>💧 Phân Bón Lá</span>
+      <span>🪨 Phân Kali Tăng Trưởng</span>
+      <span>🌾 Phân Đạm (Ure)</span>
+      <span>🏔️ Phân Lân</span>
+      <span>🍊 Phân Cây Ăn Trái</span>
+      <span>🌾 Phân Cho Lúa</span>
+      <span>🌍 Phân Cải Tạo Đất</span>
+      <span>🧫 Chế Phẩm Sinh Học</span>
+    </div>
+  </div>
+
+  <!-- ========== PRODUCTS ========== -->
+  <section id="products" class="section products">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">Danh mục sản phẩm</span>
+        <h2 class="section__title">Dòng Sản Phẩm AGRILIFE</h2>
+        <p class="section__subtitle">Công thức dinh dưỡng được nghiên cứu kỹ lưỡng cho từng loại cây trồng và điều kiện đất đai</p>
+      </div>
+
+      <div class="product-filter" id="product-filter">
+        <button class="filter-btn active" data-filter="all">Tất cả</button>
+        <button class="filter-btn" data-filter="npk">NPK & Đa lượng</button>
+        <button class="filter-btn" data-filter="organic">Hữu cơ</button>
+        <button class="filter-btn" data-filter="special">Chuyên dụng</button>
+      </div>
+
+      <div class="products__grid" id="products-grid">
+
+        <div class="product-card" data-category="npk" id="product-npk">
+          <div class="product-card__badge">Bán chạy</div>
+          <div class="product-card__img-wrap">
+            <div class="product-card__img" style="background: linear-gradient(135deg,#1a6fa8,#4da6e0);">
+              <i class="fas fa-flask product-icon"></i>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__name">Phân NPK Tổng Hợp</h3>
+            <p class="product-card__desc">Cân bằng đạm-lân-kali, thúc đẩy cây tăng trưởng toàn diện</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">350.000đ</span>
+              <button class="btn btn--primary btn--sm product-order-btn" data-product="Phân NPK Tổng Hợp">Đặt hàng</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="organic" id="product-organic-bio">
+          <div class="product-card__badge badge--green">Hữu cơ</div>
+          <div class="product-card__img-wrap">
+            <div class="product-card__img" style="background: linear-gradient(135deg,#2d7d46,#4daa50);">
+              <i class="fas fa-leaf product-icon"></i>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__name">Phân Hữu Cơ Vi Sinh</h3>
+            <p class="product-card__desc">Giàu vi sinh vật có lợi, cải tạo đất và tăng sức đề kháng cho cây</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">280.000đ</span>
+              <button class="btn btn--primary btn--sm product-order-btn" data-product="Phân Hữu Cơ Vi Sinh">Đặt hàng</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="special" id="product-foliar">
+          <div class="product-card__img-wrap">
+            <div class="product-card__img" style="background: linear-gradient(135deg,#1a8c7a,#3dcfb6);">
+              <i class="fas fa-tint product-icon"></i>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__name">Phân Bón Lá</h3>
+            <p class="product-card__desc">Hấp thu nhanh qua lá, bổ sung vi lượng và tăng quang hợp</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">220.000đ</span>
+              <button class="btn btn--primary btn--sm product-order-btn" data-product="Phân Bón Lá">Đặt hàng</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="npk" id="product-potassium">
+          <div class="product-card__img-wrap">
+            <div class="product-card__img" style="background: linear-gradient(135deg,#6a3db8,#a07de0);">
+              <i class="fas fa-rocket product-icon"></i>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__name">Phân Kali Tăng Trưởng</h3>
+            <p class="product-card__desc">Tăng độ cứng cây, cải thiện mẫu mã và hương vị nông sản</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">320.000đ</span>
+              <button class="btn btn--primary btn--sm product-order-btn" data-product="Phân Kali Tăng Trưởng">Đặt hàng</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="npk" id="product-urea">
+          <div class="product-card__img-wrap">
+            <div class="product-card__img" style="background: linear-gradient(135deg,#c9a800,#f0d000);">
+              <i class="fas fa-sun product-icon"></i>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__name">Phân Đạm (Ure)</h3>
+            <p class="product-card__desc">Hàm lượng đạm cao, kích thích đẻ nhánh và phát triển chồi mạnh</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">200.000đ</span>
+              <button class="btn btn--primary btn--sm product-order-btn" data-product="Phân Đạm (Ure)">Đặt hàng</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="npk" id="product-phosphate">
+          <div class="product-card__img-wrap">
+            <div class="product-card__img" style="background: linear-gradient(135deg,#c45e00,#f08030);">
+              <i class="fas fa-mountain product-icon"></i>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__name">Phân Lân</h3>
+            <p class="product-card__desc">Phát triển bộ rễ khỏe, tăng khả năng hấp thu nước và dưỡng chất</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">250.000đ</span>
+              <button class="btn btn--primary btn--sm product-order-btn" data-product="Phân Lân">Đặt hàng</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="special" id="product-fruit">
+          <div class="product-card__badge badge--orange">Phổ biến</div>
+          <div class="product-card__img-wrap">
+            <div class="product-card__img" style="background: linear-gradient(135deg,#b83030,#e8694a);">
+              <i class="fas fa-apple-alt product-icon"></i>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__name">Phân Cho Cây Ăn Trái</h3>
+            <p class="product-card__desc">Chuyên dùng cho sầu riêng, xoài, nhãn – tăng đậu trái và chất lượng</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">480.000đ</span>
+              <button class="btn btn--primary btn--sm product-order-btn" data-product="Phân Cho Cây Ăn Trái">Đặt hàng</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="special" id="product-rice">
+          <div class="product-card__img-wrap">
+            <div class="product-card__img" style="background: linear-gradient(135deg,#3a8a3a,#82c882);">
+              <i class="fas fa-spa product-icon"></i>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__name">Phân Chuyên Cho Lúa</h3>
+            <p class="product-card__desc">Công thức riêng cho lúa: tăng bông, chắc hạt, kháng sâu bệnh</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">300.000đ</span>
+              <button class="btn btn--primary btn--sm product-order-btn" data-product="Phân Chuyên Cho Lúa">Đặt hàng</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="organic" id="product-soil">
+          <div class="product-card__img-wrap">
+            <div class="product-card__img" style="background: linear-gradient(135deg,#7a5c38,#b8925a);">
+              <i class="fas fa-globe-asia product-icon"></i>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__name">Phân Cải Tạo Đất</h3>
+            <p class="product-card__desc">Phục hồi đất thoái hóa, cân bằng pH, tăng độ tơi xốp</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">380.000đ</span>
+              <button class="btn btn--primary btn--sm product-order-btn" data-product="Phân Cải Tạo Đất">Đặt hàng</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="organic" id="product-bio">
+          <div class="product-card__badge badge--teal">Mới</div>
+          <div class="product-card__img-wrap">
+            <div class="product-card__img" style="background: linear-gradient(135deg,#0090a0,#00c8d8);">
+              <i class="fas fa-microscope product-icon"></i>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__name">Chế Phẩm Sinh Học</h3>
+            <p class="product-card__desc">Kích thích sinh trưởng sinh học, an toàn tuyệt đối cho môi trường</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">550.000đ</span>
+              <button class="btn btn--primary btn--sm product-order-btn" data-product="Chế Phẩm Sinh Học">Đặt hàng</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== BENEFITS ========== -->
+  <section id="benefits" class="section benefits">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">Tại sao chọn AGRILIFE</span>
+        <h2 class="section__title">Lợi Ích Vượt Trội</h2>
+        <p class="section__subtitle">Đồng hành cùng nông dân Việt trên từng tấc đất, từng mùa vụ</p>
+      </div>
+
+      <div class="benefits__grid">
+        <div class="benefit-card">
+          <div class="benefit-card__icon">🌱</div>
+          <h3 class="benefit-card__title">Tăng Năng Suất Vượt Trội</h3>
+          <p class="benefit-card__text">Công thức dinh dưỡng tối ưu giúp tăng năng suất trung bình 25–40% so với phân bón thông thường</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-card__icon">🌿</div>
+          <h3 class="benefit-card__title">Cải Tạo Đất Bền Vững</h3>
+          <p class="benefit-card__text">Nuôi dưỡng hệ vi sinh vật đất, phục hồi cấu trúc đất sau nhiều vụ canh tác liên tiếp</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-card__icon">💧</div>
+          <h3 class="benefit-card__title">Tối Ưu Dinh Dưỡng Cây Trồng</h3>
+          <p class="benefit-card__text">Công nghệ giải phóng chậm giúp cây hấp thu đúng lúc, giảm lãng phí và tối đa hiệu quả</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-card__icon">♻️</div>
+          <h3 class="benefit-card__title">An Toàn Môi Trường</h3>
+          <p class="benefit-card__text">Được kiểm định bởi Bộ NN&PTNT, không tồn dư hóa chất độc hại, bảo vệ hệ sinh thái</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-card__icon">🤝</div>
+          <h3 class="benefit-card__title">Hỗ Trợ Kỹ Thuật 24/7</h3>
+          <p class="benefit-card__text">Đội ngũ kỹ sư nông nghiệp tư vấn trực tiếp, hỗ trợ lập lịch bón phân theo từng giai đoạn</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-card__icon">🏅</div>
+          <h3 class="benefit-card__title">Chất Lượng Được Chứng Nhận</h3>
+          <p class="benefit-card__text">Đạt tiêu chuẩn ISO 9001:2015, giải thưởng Nông nghiệp Xanh Việt Nam 5 năm liên tiếp</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="section testimonials">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">Khách hàng nói gì</span>
+        <h2 class="section__title">Nông Dân Tin Tưởng AGRILIFE</h2>
+      </div>
+      <div class="testimonials__grid">
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__text">"Từ khi dùng phân NPK AGRILIFE, lúa của tôi bội thu hơn hẳn. Cây cứng cáp, ít sâu bệnh hơn mà chi phí lại hợp lý."</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">NT</div>
+            <div>
+              <strong>Nguyễn Văn Tám</strong>
+              <span>Nông dân – Đồng Tháp</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__text">"Phân hữu cơ vi sinh AGRILIFE giúp đất vườn nhà tôi tơi xốp trở lại. Cây ăn trái ra trái đều, mẫu mã đẹp, bán được giá cao."</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">LT</div>
+            <div>
+              <strong>Lê Thị Hồng</strong>
+              <span>Chủ vườn – Tiền Giang</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__text">"Tôi là đại lý phân bón khu vực, chọn AGRILIFE vì chất lượng ổn định và chính sách đại lý rõ ràng. Khách hàng hài lòng, tôi yên tâm."</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">TP</div>
+            <div>
+              <strong>Trần Văn Phúc</strong>
+              <span>Đại lý – Cần Thơ</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT / FORM ========== -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <div class="contact__inner">
+        <div class="contact__info">
+          <span class="section__tag">Liên hệ với chúng tôi</span>
+          <h2 class="contact__title">Đặt Hàng & Nhận Tư Vấn Miễn Phí</h2>
+          <p class="contact__subtitle">Điền thông tin bên dưới, kỹ sư nông nghiệp AGRILIFE sẽ liên hệ tư vấn trong vòng 30 phút</p>
+          <div class="contact__details">
+            <div class="contact__detail-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>123 Nguyễn Văn Linh, Quận 7, TP.HCM</span>
+            </div>
+            <div class="contact__detail-item">
+              <i class="fas fa-phone-alt"></i>
+              <span>Hotline: <a href="tel:0901234567">0901.234.567</a></span>
+            </div>
+            <div class="contact__detail-item">
+              <i class="fas fa-clock"></i>
+              <span>Thứ 2 – Thứ 7: 7:00 – 18:00</span>
+            </div>
+            <div class="contact__detail-item">
+              <i class="fab fa-facebook"></i>
+              <span><a href="#">facebook.com/agrilife.vn</a></span>
+            </div>
+            <div class="contact__detail-item">
+              <i class="fas fa-comment-dots"></i>
+              <span><a href="#">Zalo: 0901.234.567</a></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact__form-wrap">
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="customerName">Họ và tên <span class="required">*</span></label>
+              <input type="text" id="customerName" name="customerName" placeholder="Nhập họ và tên của bạn" required />
+              <span class="form-error" id="nameError"></span>
+            </div>
+            <div class="form-group">
+              <label for="phone">Số điện thoại <span class="required">*</span></label>
+              <input type="tel" id="phone" name="phone" placeholder="0901 234 567" required />
+              <span class="form-error" id="phoneError"></span>
+            </div>
+            <div class="form-group">
+              <label for="cropType">Loại cây trồng</label>
+              <select id="cropType" name="cropType">
+                <option value="">-- Chọn loại cây trồng --</option>
+                <option value="lua">Lúa</option>
+                <option value="rau">Rau củ quả</option>
+                <option value="cay-an-trai">Cây ăn trái</option>
+                <option value="cay-cong-nghiep">Cây công nghiệp (Cà phê, Cao su...)</option>
+                <option value="hoa-kieng">Hoa & Cây kiểng</option>
+                <option value="khac">Khác</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="productInterest">Sản phẩm quan tâm</label>
+              <select id="productInterest" name="productInterest">
+                <option value="">-- Chọn sản phẩm --</option>
+                <option value="npk">Phân NPK Tổng Hợp</option>
+                <option value="huu-co">Phân Hữu Cơ Vi Sinh</option>
+                <option value="bon-la">Phân Bón Lá</option>
+                <option value="kali">Phân Kali Tăng Trưởng</option>
+                <option value="dam-ure">Phân Đạm (Ure)</option>
+                <option value="lan">Phân Lân</option>
+                <option value="cay-an-trai">Phân Cho Cây Ăn Trái</option>
+                <option value="lua-spec">Phân Chuyên Cho Lúa</option>
+                <option value="cai-tao-dat">Phân Cải Tạo Đất</option>
+                <option value="che-pham">Chế Phẩm Sinh Học</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="notes">Ghi chú</label>
+              <textarea id="notes" name="notes" rows="3" placeholder="Mô tả thêm nhu cầu, diện tích canh tác..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full" id="submit-btn">
+              <i class="fas fa-paper-plane"></i> Gửi Yêu Cầu Tư Vấn
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__col footer__brand">
+        <div class="logo logo--footer">
+          <div class="logo__img">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" width="40" height="40">
+              <rect width="48" height="48" rx="10" fill="#D68A28"/>
+              <path d="M24 8C24 8 14 16 14 26a10 10 0 0020 0C34 16 24 8 24 8z" fill="#4DAA50"/>
+              <path d="M24 20v16M20 30l4-4 4 4" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <span class="logo__text">AGRI<span>LIFE</span></span>
+        </div>
+        <p class="footer__tagline">Giải pháp phân bón thông minh – Đồng hành cùng nông dân Việt hướng đến nền nông nghiệp bền vững.</p>
+        <div class="footer__social">
+          <a href="#" class="footer__social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="footer__social-link" aria-label="Zalo"><i class="fas fa-comment-dots"></i></a>
+          <a href="#" class="footer__social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="footer__social-link" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h4 class="footer__col-title">Sản phẩm</h4>
+        <ul class="footer__links">
+          <li><a href="#products">Phân NPK Tổng Hợp</a></li>
+          <li><a href="#products">Phân Hữu Cơ Vi Sinh</a></li>
+          <li><a href="#products">Phân Bón Lá</a></li>
+          <li><a href="#products">Phân Kali Tăng Trưởng</a></li>
+          <li><a href="#products">Chế Phẩm Sinh Học</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4 class="footer__col-title">Về chúng tôi</h4>
+        <ul class="footer__links">
+          <li><a href="#">Câu chuyện AGRILIFE</a></li>
+          <li><a href="#">Công nghệ sản xuất</a></li>
+          <li><a href="#">Chứng nhận chất lượng</a></li>
+          <li><a href="#">Chính sách đại lý</a></li>
+          <li><a href="#">Tin tức nông nghiệp</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4 class="footer__col-title">Liên hệ</h4>
+        <ul class="footer__contact">
+          <li><i class="fas fa-map-marker-alt"></i> 123 Nguyễn Văn Linh, TP.HCM</li>
+          <li><i class="fas fa-phone-alt"></i> <a href="tel:0901234567">0901.234.567</a></li>
+          <li><i class="fas fa-envelope"></i> <a href="mailto:info@agrilife.vn">info@agrilife.vn</a></li>
+          <li><i class="fas fa-clock"></i> T2–T7: 7:00 – 18:00</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>© 2025 AGRILIFE. Bảo lưu mọi quyền.</p>
+        <p class="footer__credit">Thiết kế bởi <strong>Minh Đỗ</strong></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to top button -->
+  <button class="scroll-top" id="scrollTopBtn" aria-label="Lên đầu trang">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="alert">
+    <i class="fas fa-check-circle"></i>
+    <span id="toast-msg">Yêu cầu đã gửi thành công!</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
